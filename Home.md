@@ -11,7 +11,7 @@ Welcome to the elasticsearch-smalltalk wiki!
 
 ### Match
 
-## count
+### count
 
 ### Sort
 
