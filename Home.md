@@ -2,21 +2,21 @@ Welcome to the elasticsearch-smalltalk wiki!
 
 #How to use
 
+## Query
+### term query
 
-## term query
+### Match All
 
-## Match All
+### Match All, from, size
 
-## Match All, from, size
-
-## Match
+### Match
 
 ## count
 
-## Sort
+### Sort
 
-## Range
+### Range
 
-## filter
+## Filter
 
 ## Aggregations
